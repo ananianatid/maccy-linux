@@ -1,0 +1,16 @@
+[Desktop Entry]
+Type=Application
+Name=Maccy
+Comment=Clipboard manager
+Exec=@BIN@ --show
+Icon=edit-paste
+Terminal=false
+Categories=Utility;
+Keywords=clipboard;history;paste;presse-papiers;
+StartupNotify=false
+Actions=preferences;
+
+[Desktop Action preferences]
+Name=Preferences
+Name[fr]=Préférences
+Exec=@BIN@ --preferences

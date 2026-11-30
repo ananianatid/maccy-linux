@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Maccy
+Comment=Clipboard manager
+Exec=@BIN@
+Icon=edit-paste
+Terminal=false
+NoDisplay=true
+X-GNOME-Autostart-enabled=true
