@@ -310,7 +310,7 @@ class Popup(Adw.ApplicationWindow):
         paste = self.settings["pasteByDefault"] != alt
         plain = self.settings["removeFormattingByDefault"] != shift
         self.close_popup()
-        self.on_select(item, paste=paste, plain=plain)
+        self.on_select(item, paste_item=paste, plain=plain)
 
     # -- keyboard -----------------------------------------------------------
     def _on_key(self, _controller, keyval, keycode, state):
